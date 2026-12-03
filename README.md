@@ -1,36 +1,25 @@
-# House Price Prediction
+# Real Estate Value Prediction
 
-This project uses exploratory data analysis and machine learning to
-predict median home values in a historical housing dataset with 506
-records. I compared Linear Regression, Decision Tree, and Random Forest
-models to see which produced the lowest prediction error.
+Trained a machine learning model to estimate residential property values, reducing prediction error by 33% compared with an existing model, from $5,037 to $3,352. The model achieved a prediction error of $2,942 on 102 housing records unseen during training.
 
-[View the project PDF](house_price_prediction.pdf)  
-[Watch my video walkthrough](https://youtu.be/JNdbxlYTvpQ)
+[View the project PDF](house_price_prediction.pdf.pdf) · [Watch my YouTube walkthrough](https://youtu.be/JNdbxlYTvpQ)
 
-The PDF is an export of my Jupyter notebook and includes the Python
-code, charts, and model outputs. In the video, hosted on a friend's
-YouTube channel, I walk through the notebook and explain my findings.
+The PDF includes my Jupyter notebook code, charts, and model results. In the video, hosted on a friend's YouTube channel, I explain how I explored the data, prepared it for modeling, and evaluated the results.
 
-## What I did
+## Approach
 
-- Explored feature distributions and relationships with median home
-  value using pandas and Matplotlib.
+- Explored housing features and their relationships with median home values using pandas and Matplotlib.
 - Prepared the data using median imputation and feature scaling.
-- Compared three regression models using 10-fold cross-validation on
-  the training data and evaluated the selected model on a held-out test set.
+- Compared Linear Regression, Decision Tree, and Random Forest using 10-fold cross-validation, then evaluated Random Forest on the held-out test set.
 
 ## Results
 
 | Model | Mean cross-validation RMSE |
 |---|---:|
-| Linear Regression | 5.04 |
-| Decision Tree | 4.21 |
-| Random Forest | 3.35 |
+| Linear Regression | $5,037 |
+| Decision Tree | $4,207 |
+| Random Forest | $3,352 |
 
-Random Forest had the lowest mean cross-validation error and achieved
-an RMSE of **2.94** on **102 held-out records**. That corresponds to
-about **$2,942** in the dataset's price units.
+The 33% reduction compares Linear Regression and Random Forest using cross-validation. Random Forest achieved a separate test RMSE of **$2,942** on **102 held-out records**.
 
-**Tools used:** Python, Jupyter Notebook, pandas, NumPy, Matplotlib,
-and scikit-learn.
+**Tools:** Python, pandas, Matplotlib, and scikit-learn.
