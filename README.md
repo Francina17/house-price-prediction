@@ -2,7 +2,7 @@
 
 Trained a machine learning model to estimate residential property values, reducing prediction error by 33% compared with an existing model, from $5,037 to $3,352. The model achieved a prediction error of $2,942 on 102 housing records unseen during training.
 
-[View the project PDF](house_price_prediction.pdf.pdf) · [Watch my YouTube walkthrough](https://youtu.be/JNdbxlYTvpQ)
+[View the project PDF](house_price_prediction.pdf) · [Watch my YouTube walkthrough](https://youtu.be/JNdbxlYTvpQ)
 
 The PDF includes my Jupyter notebook code, charts, and model results. In the video, hosted on a friend's YouTube channel, I explain how I explored the data, prepared it for modeling, and evaluated the results.
 
